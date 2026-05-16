@@ -18,9 +18,6 @@ export const metadata: Metadata = {
   description: "A mobile-first tip calculator that helps restaurant staff and group diners split tips quickly and accurately based on service quality.",
   keywords: ["tip calculator", "split tip", "restaurant", "group dining", "bill split"],
   authors: [{ name: "Tip Calculator" }],
-  icons: {
-    icon: "https://z-cdn.chatglm.cn/z-ai/static/logo.svg",
-  },
   openGraph: {
     title: "Tip Calculator",
     description: "Split tips effortlessly among your group",
